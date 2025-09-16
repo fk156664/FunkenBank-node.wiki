@@ -16,9 +16,19 @@ Vorgehen: Alle Attribute werden gesammelt:
 
 
 ````
-1NF_Zeugnis(_Vorname_, _Nachname_, _Schuljahr_, _Halbjahr_, _Geburtsdatum_, _Fächer_, Geburtsort, Beruf, Fachklasse, Fehlstd, UnetschuFehlstd, Noten, Zeugnisdatum, Bestanden, Schulleitung, Klkassenleitung, Bemerkung, Ausstellungsort, Lernbereich)
+1NF_Zeugnis(_Vorname_, _Nachname_, _Schuljahr_, _Halbjahr_, _Geburtsdatum_, _Fächer_, Geburtsort, Beruf, Fachklasse, Fehlstd, UnetschuFehlstd, Noten, Zeugnisdatum, Bestanden, Schulleitung, Klassenleitung, Bemerkung, Ausstellungsort, Lernbereich)
 
-Student(_Vorname_, _Nachname_ , _Geburtsdatum_, Geburtsort)
+2NF_Student(_Vorname_, _Nachname_ , _Geburtsdatum_, Geburtsort)
+2NF_Zeugnis(_Vorname_, _Nachname_ , _Geburtsdatum_, _Zeugnisdatum_, Fehlstd, UnentschuFehlstd, Bestanden, Schulleiter, Bemerkung, Ausstellungsort, Lernbereich,)
+2NF_Klasse(_Schuljahr_,_Fachklasse_, Beruf, Klassenleitung)
+2NF_ZeugnisFach(_Vorname_, _Nachname_ , _Geburtsdatum_, _Zeugnisdatum_, _Fächer_ Note)
+
+
+##Bringe die Tabelle nach 3NF!
+
+
+````
+3NF_
 
 
 
